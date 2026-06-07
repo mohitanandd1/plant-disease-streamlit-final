@@ -2,5 +2,5 @@ streamlit
 ultralytics
 pillow
 pandas
-opencv-python
+opencv-python-headless
 numpy
